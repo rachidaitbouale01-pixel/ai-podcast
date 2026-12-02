@@ -11,6 +11,18 @@
       "bytes": 8394381,
       "duration": 699,
       "pubDate": "Sun, 01 Nov 2026 10:39:28 +0000"
+    },
+    {
+      "id": "ep002-1796172317",
+      "number": 2,
+      "topic": "Tracing every pallet and bag: end-to-end traceability in S/4HANA",
+      "title": "Ep. 2 | Tracing Every Pallet and Bag in S/4HANA",
+      "description": "In this episode of Logistics Tomorrow: SAP Edition, created and curated by SAP S/4HANA consultant and PhD researcher Rachid Ait Bouale, we explore end-to-end traceability for pallets and bags. We break down why handling units matter, the dangers of paper batch tracking, and how to design your system for auditor questions. Got a story about this from your own plant or warehouse? Message Rachid Ait Bouale on LinkedIn. The best ones might become a future episode. | AI-voiced episode, created and curated by Rachid Ait Bouale.",
+      "audio": "episodes/ep002.mp3",
+      "cover": "episodes/ep002.png",
+      "bytes": 2759948,
+      "duration": 229,
+      "pubDate": "Wed, 02 Dec 2026 00:45:17 +0000"
     }
   ]
 }

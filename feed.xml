@@ -30,6 +30,35 @@ Apple Podcasts: https://podcasts.apple.com/us/podcast/logistics-tomorrow-sap-edi
     <podcast:locked owner="aitboualerachid@gmail.com">yes</podcast:locked>
     <podcast:guid>83640d62-1dd5-5284-aade-d7adad3c73df</podcast:guid>
     <item>
+      <title>Ep. 2 | Tracing Every Pallet and Bag in S/4HANA</title>
+      <description>In this episode of Logistics Tomorrow: SAP Edition, created and curated by SAP S/4HANA consultant and PhD researcher Rachid Ait Bouale, we explore end-to-end traceability for pallets and bags. We break down why handling units matter, the dangers of paper batch tracking, and how to design your system for auditor questions. Got a story about this from your own plant or warehouse? Message Rachid Ait Bouale on LinkedIn. The best ones might become a future episode. | AI-voiced episode, created and curated by Rachid Ait Bouale.
+
+Follow Rachid Ait Bouale:
+LinkedIn: https://www.linkedin.com/in/rachid-ait-bouale-587633242/
+Newsletter (beehiiv): https://logisticstomorrow.beehiiv.com/
+Substack: https://logisticstomorrow.substack.com/
+Spotify: https://open.spotify.com/show/2UlzxTK5tT6b54n4lzOuEB
+Apple Podcasts: https://podcasts.apple.com/us/podcast/logistics-tomorrow-sap-edition/id6829428776</description>
+      <itunes:summary>In this episode of Logistics Tomorrow: SAP Edition, created and curated by SAP S/4HANA consultant and PhD researcher Rachid Ait Bouale, we explore end-to-end traceability for pallets and bags. We break down why handling units matter, the dangers of paper batch tracking, and how to design your system for auditor questions. Got a story about this from your own plant or warehouse? Message Rachid Ait Bouale on LinkedIn. The best ones might become a future episode. | AI-voiced episode, created and curated by Rachid Ait Bouale.
+
+Follow Rachid Ait Bouale:
+LinkedIn: https://www.linkedin.com/in/rachid-ait-bouale-587633242/
+Newsletter (beehiiv): https://logisticstomorrow.beehiiv.com/
+Substack: https://logisticstomorrow.substack.com/
+Spotify: https://open.spotify.com/show/2UlzxTK5tT6b54n4lzOuEB
+Apple Podcasts: https://podcasts.apple.com/us/podcast/logistics-tomorrow-sap-edition/id6829428776</itunes:summary>
+      <enclosure url="https://rachidaitbouale01-pixel.github.io/ai-podcast/episodes/ep002.mp3" length="2759948" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep002-1796172317</guid>
+      <pubDate>Wed, 02 Dec 2026 00:45:17 +0000</pubDate>
+      <itunes:duration>229</itunes:duration>
+      <itunes:image href="https://rachidaitbouale01-pixel.github.io/ai-podcast/episodes/ep002.png"/>
+      <itunes:episode>2</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <link>https://rachidaitbouale01-pixel.github.io/ai-podcast/</link>
+      <podcast:transcript url="https://rachidaitbouale01-pixel.github.io/ai-podcast/episodes/ep002.txt" type="text/plain"/>
+    </item>
+    <item>
       <title>Ep. 1 | Why Production Plans Fail Before the Shop Floor</title>
       <description>Ever wonder why a production schedule looks completely green in SAP, yet the assembly line halts by mid-morning? In this premiere episode of Logistics Tomorrow, Alex and Sara unpack how corrupted master data tricks Material Requirements Planning into confident failure. Learn the operational warning signs and Rachid Ait Bouale's field-tested method for auditing MRP views and establishing data ownership. Got a story about this from your own plant or warehouse? Message Rachid Ait Bouale on LinkedIn. | AI-voiced episode, created and curated by Rachid Ait Bouale.
 
