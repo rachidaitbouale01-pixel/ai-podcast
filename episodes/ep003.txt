@@ -1,0 +1,208 @@
+Double Quality Control: Catching Defects Early
+
+Alex and Sara explore when double quality control protects margins and when it just clogs the line. Drawing on Rachid Ait Bouale's experience with SAP S/4HANA QM, this episode breaks down where to place inspection lots for maximum impact. Got a story about this from your own plant or warehouse? Message Rachid Ait Bouale on LinkedIn. The best ones might become a future episode.
+
+Alex: Welcome to Logistics Tomorrow: SAP Edition, produced by Rachid Ait Bouale. Sara, have you ever packed your suitcase, checked it twice, and still checked your pocket three times on the way to the airport?
+
+Sara: Every single time. That panic at the terminal door is universal.
+
+Alex: Exactly. But imagine if checking your pocket delayed your flight by two hours. That is kind of what plant managers wrestle with when they talk about double quality control.
+
+Sara: It really is. In manufacturing, every time you stop a part to inspect it, the clock is ticking and inventory is sitting idle.
+
+Alex: Yet if that part is broken and you ship it, you are in a world of hurt.
+
+Sara: Tremendous hurt. In traditional quality management, there is this classic concept known as the rule of ten.
+
+Alex: The rule of ten? How does that work?
+
+Sara: Basically, every step further down the supply chain a defect travels, the cost to fix it multiplies by ten.
+
+Alex: Ten times? So if it costs one dollar to fix at the raw material stage...
+
+Sara: It costs ten dollars to fix on the shop floor, a hundred dollars once it is assembled into a finished product, and a thousand dollars once the customer opens the box.
+
+Alex: Ouch. That makes you want to put an inspection station at every single doorway in the factory.
+
+Sara: Right, but you cannot do that. That is how you turn a profitable plant into a parking lot of work-in-progress.
+
+Alex: So where does SAP fit into this balancing act? Specifically S/4HANA QM?
+
+Sara: Well, in Rachid's experience, S/4HANA QM gives you clear trigger points. Inspection lots can be triggered at goods receipt, during production, and right before delivery.
+
+Alex: Let us break those three down. What actually happens at goods receipt?
+
+Sara: Think of goods receipt as the front gate of the fortress. A supplier delivers a batch of raw steel, electronic chips, or food ingredients.
+
+Alex: Before anyone touches it, the system creates an inspection lot.
+
+Sara: Exactly. The warehouse posts the goods receipt, and S/4HANA automatically generates an inspection lot type 01. The stock goes into quality inspection status, meaning production cannot consume it yet.
+
+Alex: It is quarantined digitally.
+
+Sara: Digitally and physically. A technician samples the batch, runs the tests, records results, and makes what SAP calls a usage decision.
+
+Alex: Usage decision meaning either thumbs up or thumbs down?
+
+Sara: Yes, accept or reject. If it passes, the stock moves to unrestricted use. Production can finally touch it.
+
+Alex: Okay, that is checkpoint number one. What about during production?
+
+Sara: That is in-process inspection. In S/4HANA, that is usually tied directly to the routing or recipe using inspection lot type 03.
+
+Alex: So while the machine is running, the operator is checking parts?
+
+Sara: Precisely. Say you are machining engine blocks. After milling operation 20, you measure critical tolerances before operation 30 paints or coats the metal.
+
+Alex: Because painting a cracked block is just throwing good money after bad.
+
+Sara: Exactly. You never want to add value to scrap.
+
+Alex: Makes total sense. And then checkpoint three happens before delivery, right?
+
+Sara: Right. That is an outbound delivery inspection, often using lot type 10. When a sales order delivery is created, the system triggers a final gate check before shipping to the customer.
+
+Alex: So that is three built-in places where S/4HANA can stop the train. But our topic today is double quality control. Does that mean checking at two of these gates, or checking twice at the same gate?
+
+Sara: It usually means having a secondary gate downstream to verify what already passed an earlier check. Or having an intensive incoming check backed by a final release check.
+
+Alex: Wait, if we already inspected it at goods receipt, why on earth would we check it again before shipping?
+
+Sara: Rachid's take on this is very specific. A second checkpoint makes sense when a defect found late is very expensive, like food safety or customer returns.
+
+Alex: Food safety. Wow, yeah. You cannot afford to get that wrong.
+
+Sara: Not even once. Think about infant formula or dairy. You inspect incoming raw milk for antibiotics and bacteria. That is checkpoint one.
+
+Alex: Right, keep the bad stuff out of the processing vats.
+
+Sara: Exactly. But during blending, drying, and packaging, equipment can wear out, seals can fail, or cross-contamination can happen.
+
+Alex: So if you only checked at goods receipt, you would miss everything that went wrong inside your own four walls.
+
+Sara: And the cost of a missed defect there is not just a scrap part. It is a nationwide product recall, brand destruction, regulatory fines, and people getting sick.
+
+Alex: That is a textbook case where a late defect is devastatingly expensive.
+
+Sara: Utterly catastrophic. In that scenario, Rachid's logic holds completely: you must have that second checkpoint before release.
+
+Alex: What about high-value manufacturing, like aerospace or automotive electronics?
+
+Sara: Same principle. Imagine an airbag sensor. If a semiconductor fails at the supplier, catching it at incoming inspection costs pennies. If it fails after being soldered onto a circuit board inside a steering column, the OEM has to recall thousands of vehicles.
+
+Alex: The warranty claims alone could wipe out the entire margin on that contract.
+
+Sara: Easily. So the supplier tests the raw silicon, and then the Tier 1 manufacturer runs an automated end-of-line test before packing. That is double quality control done right.
+
+Alex: Okay, that sounds so logical. But Sara, if double checking is so great, why don't companies just double check everything?
+
+Sara: Because of the trap Rachid talks about: the risk of adding checks that slow production without adding value.
+
+Alex: Checkpoint fever.
+
+Sara: Checkpoint fever, exactly. What happens on the shop floor when people get nervous about quality?
+
+Alex: They add another clipboard and another sign-off.
+
+Sara: Every single time. Someone gets burned by a customer complaint on a Thursday, and by Monday morning, there is a new mandatory inspection step at packaging.
+
+Alex: And nobody ever removes an inspection step once it is created.
+
+Sara: Never. It becomes industrial sedimentary rock. Layer upon layer of audits, checklists, and hold points.
+
+Alex: What does that look like inside S/4HANA?
+
+Sara: A nightmare of open inspection lots. Pallets sitting on yellow lines waiting for a quality technician to click usage decision in the system. The ERP shows inventory, but sales cannot ship it because the stock is tied up in status Q.
+
+Alex: And lead times explode.
+
+Sara: Lead times explode, warehouse space vanishes, and operators start treating the checks like rubber-stamping rituals.
+
+Alex: Oh, that is dangerous. When you have too many checks, people stop paying attention.
+
+Sara: Human nature takes over. If an inspector knows there is another check right after them, their subconscious says, well, if I miss it, the next person will catch it.
+
+Alex: And the next person assumes the first person caught it!
+
+Sara: Diffusion of responsibility on the assembly line. You end up doubling your labor cost and halving your vigilance.
+
+Alex: That is wild. So how do supply chain leaders avoid that trap?
+
+Sara: That brings us to Rachid's key lesson: place quality checkpoints where the cost of a missed defect is highest.
+
+Alex: Notice the phrasing there: where the cost of a missed defect is highest, not just wherever defects happen.
+
+Sara: That distinction is everything. Let us take an everyday analogy. Imagine you are building a custom dining table.
+
+Alex: I love woodworking analogies. Let us hear it.
+
+Sara: You buy raw oak planks. You check them for moisture content and severe warping at receipt.
+
+Alex: Right, because if the wood is wet, everything you build will crack later.
+
+Sara: Exactly. High consequence. Then you cut the planks, plane them, and sand them. Do you need a formal ten-minute quality inspection after every single pass of the sander?
+
+Alex: No, of course not. You just feel the wood as you work. If there is a rough spot, you hit it with the sander again.
+
+Sara: Right, the operator controls the quality inline. But before you apply the permanent polyurethane finish, what do you do?
+
+Alex: You wipe it down under good lighting and inspect every square inch.
+
+Sara: Why?
+
+Alex: Because once that clear coat cures, removing a scratch means stripping the entire table down to bare wood.
+
+Sara: Spot on. The cost of fixing a scratch after clear coat is astronomical compared to fixing it before. That is where your second checkpoint belongs: right before the point of irreversible cost.
+
+Alex: The point of irreversible cost. I love that phrase.
+
+Sara: In process manufacturing, that might be heat treatment, autoclaving, packaging into sterile pouches, or container sealing.
+
+Alex: Once it is sealed, checking it means destroying it.
+
+Sara: Precisely. Destructive testing is expensive. So you put your gates where you protect downstream value.
+
+Alex: Sara, how do you set this up in S/4HANA so the system works with you instead of against you?
+
+Sara: You use smart QM configuration. For instance, dynamic sampling and skip lots.
+
+Alex: Skip lots? How do those work?
+
+Sara: In S/4HANA, if a trusted supplier sends you fifty consecutive deliveries with zero defects, the system can automatically skip incoming inspection for the next ten shipments.
+
+Alex: So the lot goes straight into unrestricted stock without human intervention?
+
+Sara: Directly to the line. But if a defect is ever detected, the system automatically tightens the inspection rules back to one hundred percent inspection.
+
+Alex: That is brilliant because it saves your quality team's hours for where the real risks are.
+
+Sara: Exactly. You shift your scarce technical hours away from routine goods receipts from verified suppliers, and you redeploy those inspectors to your critical mid-process or pre-delivery gates.
+
+Alex: So double quality control does not mean double the workload across the board. It means intelligent, targeted redundancy.
+
+Sara: You nailed it. Targeted redundancy where the downside risk justifies the overhead.
+
+Alex: Let us pull this together into practical advice. If someone is managing a plant or configuring S/4HANA QM right now, what are our three takeaways?
+
+Sara: Takeaway one: Map your cost curve before you map your inspection lots. Do not place checkpoints based on habit. Place them right before the operations where scrap cost or rework cost spikes exponentially.
+
+Alex: Like right before the paint shop, or right before final packaging.
+
+Sara: Exactly. Takeaway two: Use S/4HANA trigger points strategically. Goods receipt, in-process, and pre-delivery are your levers. Reserve true double checks for high-consequence products like food safety, medical devices, or customer-critical components where returns destroy your business.
+
+Alex: And takeaway three?
+
+Sara: Takeaway three: Beware of checkpoint creep. Regularly audit your open inspection lots and cycle times. If an inspection gate is not catching defects and not protecting a high-risk step, streamline it or use skip-lot logic so you do not choke your throughput.
+
+Alex: Protect your margins without starving your production line. Clean, simple, and practical.
+
+Sara: That is the goal of good supply chain design.
+
+Alex: Got a story about this from your own plant or warehouse? Message Rachid Ait Bouale on LinkedIn. The best ones might become a future episode.
+
+Sara: We would love to hear how your teams balance speed and inspection.
+
+Alex: Thanks for listening to Logistics Tomorrow: SAP Edition. Until next time!
+
+Sara: Take care.
+

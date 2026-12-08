@@ -30,6 +30,35 @@ Apple Podcasts: https://podcasts.apple.com/us/podcast/logistics-tomorrow-sap-edi
     <podcast:locked owner="aitboualerachid@gmail.com">yes</podcast:locked>
     <podcast:guid>83640d62-1dd5-5284-aade-d7adad3c73df</podcast:guid>
     <item>
+      <title>Ep. 3 | Double Quality Control: Catching Defects Early</title>
+      <description>Alex and Sara explore when double quality control protects margins and when it just clogs the line. Drawing on Rachid Ait Bouale's experience with SAP S/4HANA QM, this episode breaks down where to place inspection lots for maximum impact. Got a story about this from your own plant or warehouse? Message Rachid Ait Bouale on LinkedIn. The best ones might become a future episode. | AI-voiced episode, created and curated by Rachid Ait Bouale.
+
+Follow Rachid Ait Bouale:
+LinkedIn: https://www.linkedin.com/in/rachid-ait-bouale-587633242/
+Newsletter (beehiiv): https://logisticstomorrow.beehiiv.com/
+Substack: https://logisticstomorrow.substack.com/
+Spotify: https://open.spotify.com/show/2UlzxTK5tT6b54n4lzOuEB
+Apple Podcasts: https://podcasts.apple.com/us/podcast/logistics-tomorrow-sap-edition/id6829428776</description>
+      <itunes:summary>Alex and Sara explore when double quality control protects margins and when it just clogs the line. Drawing on Rachid Ait Bouale's experience with SAP S/4HANA QM, this episode breaks down where to place inspection lots for maximum impact. Got a story about this from your own plant or warehouse? Message Rachid Ait Bouale on LinkedIn. The best ones might become a future episode. | AI-voiced episode, created and curated by Rachid Ait Bouale.
+
+Follow Rachid Ait Bouale:
+LinkedIn: https://www.linkedin.com/in/rachid-ait-bouale-587633242/
+Newsletter (beehiiv): https://logisticstomorrow.beehiiv.com/
+Substack: https://logisticstomorrow.substack.com/
+Spotify: https://open.spotify.com/show/2UlzxTK5tT6b54n4lzOuEB
+Apple Podcasts: https://podcasts.apple.com/us/podcast/logistics-tomorrow-sap-edition/id6829428776</itunes:summary>
+      <enclosure url="https://rachidaitbouale01-pixel.github.io/ai-podcast/episodes/ep003.mp3" length="7753868" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep003-1796751108</guid>
+      <pubDate>Tue, 08 Dec 2026 17:31:48 +0000</pubDate>
+      <itunes:duration>646</itunes:duration>
+      <itunes:image href="https://rachidaitbouale01-pixel.github.io/ai-podcast/episodes/ep003.png"/>
+      <itunes:episode>3</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <link>https://rachidaitbouale01-pixel.github.io/ai-podcast/</link>
+      <podcast:transcript url="https://rachidaitbouale01-pixel.github.io/ai-podcast/episodes/ep003.txt" type="text/plain"/>
+    </item>
+    <item>
       <title>Ep. 2 | Tracing Every Pallet and Bag in S/4HANA</title>
       <description>In this episode of Logistics Tomorrow: SAP Edition, created and curated by SAP S/4HANA consultant and PhD researcher Rachid Ait Bouale, we explore end-to-end traceability for pallets and bags. We break down why handling units matter, the dangers of paper batch tracking, and how to design your system for auditor questions. Got a story about this from your own plant or warehouse? Message Rachid Ait Bouale on LinkedIn. The best ones might become a future episode. | AI-voiced episode, created and curated by Rachid Ait Bouale.
 
